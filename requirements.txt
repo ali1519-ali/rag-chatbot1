@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+qdrant-client
+pydantic
+huggingface_hub>=0.24.0
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+pypdf
+streamlit
+google-generativeai
+python-multipart

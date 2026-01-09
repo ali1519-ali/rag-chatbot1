@@ -1,0 +1,84 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.dev
+.env.prod
+
+# Vector stores (these will be generated, not committed)
+vector_store/
+chroma/
+faiss_index/
+
+# Logs
+*.log
+logs/
+
+# Process files
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Local development settings
+.settings/
+.settings_local/
+
+# Pytest
+.pytest_cache/
+.pytest_tmp/
+
+# Google API key (if stored locally)
+GOOGLE_API_KEY
+
+# Exclude large data files (uncomment if needed)
+# *.pdf
+# *.docx
+# *.txt
+# *.csv
